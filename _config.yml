@@ -495,3 +495,5 @@ jsonresume:
   - languages
   - interests
   - references
+
+# CI retrigger: ruby-setup step failed transiently on previous push
